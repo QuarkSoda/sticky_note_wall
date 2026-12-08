@@ -1,0 +1,73 @@
+@import url('https://fonts.googleapis.com/css2?family=Amatic+SC:wght@400;700&family=Caveat:wght@400..700&family=Comic+Relief:wght@400;700&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Caveat';
+}
+
+body {
+    background-color: #E8DFF5;
+    font-size: 1.5rem;
+}
+
+.main-container {
+    /*border: 1px solid white;*/
+
+    width: 95%;
+    margin: auto;
+}
+
+.container-1 {
+    margin-left: 5%;
+}
+
+.container-2 {
+    /*border: 1px solid white;*/
+
+    display: flex;
+    justify-content: flex-start;
+    flex-wrap: wrap;
+    margin-top: 20px;
+    margin-left: 5%;
+}
+
+.container-3 {
+    display: none;
+    position: absolute;
+    top: 26%;
+    left: 40%;
+    font-size: 2.2rem;
+}
+
+textarea {
+    box-shadow: 10px 10px 24px 0px rgba(255, 255, 255, 0.4);
+    outline: none;
+    border: none;
+    width: 275px;
+    height: 275px;
+    padding: 40px 25px 25px 25px;
+}
+
+svg {
+    color: rgb(47, 43, 43);
+}
+
+
+#check-icon {
+    position: absolute;
+    right: 17%;
+    top: 4%;
+}
+
+#x-icon {
+    position: absolute;
+    right: 5%;
+    top: 4%;
+}
+
+#btn-icon {
+    color: #E8DFF5;
+}
